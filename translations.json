@@ -25,7 +25,14 @@
     "wait": "If no listed target is available, save your attacks. After a reset, start again at your first target.",
     "only": "Stick to these names. If all are grey, wait for a reset and start at the top again.",
     "switch": "Change theme",
-    "footer": "Check the game for live target availability."
+    "footer": "Check the game for live target availability.",
+    "reminder": "Try to use 2–3 attacks now and save the rest for later.",
+    "count": "Attacks used",
+    "local": "Check in game",
+    "private": "Check in game",
+    "more": "Add one attack",
+    "less": "Undo one attack",
+    "complete": "All five attacks used"
   },
   "pt": {
     "brand": "Duelos do Dia 6",
@@ -53,6 +60,13 @@
     "wait": "Se não houver alvos disponíveis, guarde seus ataques. Quando a lista reiniciar, volte ao primeiro alvo principal.",
     "only": "Ataque apenas esses jogadores. Se todos estiverem em cinza, aguarde a lista reiniciar e volte ao primeiro nome.",
     "switch": "Mudar tema",
-    "footer": "Confira no jogo quais alvos estão disponíveis."
+    "footer": "Confira no jogo quais alvos estão disponíveis.",
+    "reminder": "Tente usar 2 ou 3 ataques agora e guarde o resto para depois.",
+    "count": "Ataques usados",
+    "local": "Confira no jogo",
+    "private": "Confira no jogo",
+    "more": "Somar um ataque",
+    "less": "Desfazer um ataque",
+    "complete": "Você usou os cinco ataques"
   }
 }

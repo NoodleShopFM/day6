@@ -8,7 +8,7 @@ button{background:none;border:0;padding:0}button:disabled{opacity:.4;cursor:defa
 a{text-decoration:none}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 header{background:var(--nav);border-bottom:1px solid var(--line)}
-nav,.mark,.tools,.lang,.line,.row,.member,.step,.back,.share,summary,.between{display:flex;align-items:center}
+nav,.mark,.tools,.lang,.line,.row,.member,.back,.share,summary,.between{display:flex;align-items:center}
 nav,.between,.member,summary,.line{justify-content:space-between}
 nav{max-width:1024px;margin:auto;height:68px;padding:0 24px}
 .mark{font-weight:800;letter-spacing:-.5px;font-size:19px;gap:10px}
@@ -48,11 +48,12 @@ input::placeholder{color:var(--sub)}
 .share{border:1px solid var(--line);padding:8px 12px}
 .share .icon{width:17px}
 .detail .panel{padding-top:14px}
-.detail h2{margin:8px 0 12px;font-size:29px}
-.steps{display:grid;grid-template-columns:1fr 1fr;background:var(--row);padding:14px;border-radius:12px;margin-bottom:20px;gap:14px}
-.step{align-items:flex-start;gap:9px;font-size:14px}
-.step .icon{color:var(--gold)}.step+.step{border-left:1px solid var(--line);padding-left:14px}.step+.step .icon{color:var(--blue)}
-.step small{font-weight:600;display:block;font-size:12px;color:var(--sub)}
+.reminder{margin:0 0 18px;color:var(--gold)}
+.detail h2{margin:8px 0 4px;font-size:29px}
+
+
+
+
 ol{margin:9px 0 13px;padding:0;list-style:none}
 .row{min-height:46px;border-bottom:1px solid var(--line);gap:12px;overflow-wrap:anywhere;font-weight:650}
 .row:last-child{border:0}
@@ -76,7 +77,7 @@ h1{font-size:clamp(29px,9vw,48px);gap:12px}.eyebrow{font-size:10px}#date{font-si
 .hero{height:182px}.match{padding-top:24px}.detail h2{margin:4px 0 10px;font-size:24px}
 main{padding:0 10px;margin-top:-43px}.panel{padding:16px 13px;border-radius:16px}h2{font-size:22px}
 .roster{gap:6px}.member{padding:9px;font-size:14px;min-height:48px}.member .icon{width:12px}
-label.search{margin:12px 0}input{height:48px}p{font-size:14px}.steps{padding:10px;gap:7px;margin-bottom:14px}.step{gap:5px;font-size:13px}.step+.step{padding-left:8px}.step .icon{width:16px;height:16px}.detail .panel{padding-top:6px}.row{min-height:42px}
+label.search{margin:12px 0}input{height:48px}p{font-size:14px}.detail .panel{padding-top:6px}.row{min-height:42px}
 }
-@media(max-width:365px){.member .icon,.step svg{display:none}.lang button{padding:6px 8px}.share{padding:6px}.mark{letter-spacing:-.7px}}
+@media(max-width:365px){.member .icon{display:none}.lang button{padding:6px 8px}.share{padding:6px}.mark{letter-spacing:-.7px}}
 @media print{.tools,.share,.back,.hero,#land,footer{display:none}main{margin:0}.panel{box-shadow:none}}

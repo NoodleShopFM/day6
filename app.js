@@ -57,10 +57,7 @@ function showMember(name){
   app.innerHTML=`<section class="panel">
     <div class="between"><a class="back" href="#/">${icon('arrow')}${t.back}</a><button class="share" id="copy">${icon('share')}<span aria-live="polite">${t.share}</span></button></div>
     <h2>${esc(name)}</h2>
-    <div class="steps">
-      <div class="step">${icon('sun')}<div><small>${t.first}</small><b>${t.early}</b></div></div>
-      <div class="step">${icon('moon')}<div><small>${t.second}</small><b>${t.later}</b></div></div>
-    </div>
+    <p class="reminder">${t.reminder}</p>
     <h3>${t.targets}</h3><p>${t.order}</p>
     <ol id="primary">${lines(targets,false)}</ol>
     ${fallback.length?`<details id="backups"><summary>${t.backup} (${fallback.length}) ${icon('arrow')}</summary>
@@ -92,7 +89,7 @@ function render(){
 }
 async function start(){
   try{
-    [data,translations]=await Promise.all(['assignments.json','translations.json'].map(async file=>{
+    [data,translations]=await Promise.all(['assignments.json','translations.json?v=3'].map(async file=>{
       const r=await fetch('./'+file,{cache:'no-store'})
       if(!r.ok)throw Error(r.status);return r.json()
     }))
