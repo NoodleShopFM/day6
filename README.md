@@ -6,10 +6,7 @@ The page runs entirely in the browser. The member, language and theme are stored
 
 ## Weekly updates
 
-Replace assignments.json with the new public assignments. Keep names exactly as shown in game. Set updated to a fresh YYYY-MM-DD roster date for the roster timestamp. The players object maps each name to two ordered arrays.
-
-- targets lists the main opponents in priority order.
-- fallback lists additional opponents in board order. Exclude primary names and repeated backups. The site also filters these automatically. An empty array means the player should stick to the primary list.
+Replace assignments.json with the new public assignments. Keep names exactly as shown in game. Set updated to a fresh YYYY-MM-DD roster date for the roster timestamp. Each player has one ordered list in `targets`. Keep `fallback` empty for compatibility. Remove duplicates and preserve the assigned order.
 
 All published names and assignments are public. Keep raw captures and simulation results outside this repository.
 

@@ -49,20 +49,17 @@ function showDirectory(invalid){
   q.oninput=filter; filter()
 }
 function showMember(name){
-  const {targets,fallback:backups}=data.players[name]
-  const fallback=[...new Set(backups)].filter(n=>!targets.includes(n))
-  const lines=(names,backup)=>names.map((n,i)=>`<li class="row"><span class="number">${backup?'•':i+1}</span>${esc(n)}</li>`).join('')
   save('member',name)
   app.className='detail'
+  const {targets}=data.players[name]
+  const lines=targets.map((n,i)=>`<li class="row"><span class="number">${i+1}</span>${esc(n)}</li>`).join('')
   app.innerHTML=`<section class="panel">
     <div class="between"><a class="back" href="#/">${icon('arrow')}${t.back}</a><button class="share" id="copy">${icon('share')}<span aria-live="polite">${t.share}</span></button></div>
     <h2>${esc(name)}</h2>
     <p class="reminder">${t.reminder}</p>
     <h3>${t.targets}</h3><p>${t.order}</p>
-    <ol id="primary">${lines(targets,false)}</ol>
-    ${fallback.length?`<details id="backups"><summary>${t.backup} (${fallback.length}) ${icon('arrow')}</summary>
-      <p>${t.backupIntro}</p><ol>${lines(fallback,true)}</ol></details>`:''}
-    <p class="note">${icon('cycle')}<span>${fallback.length?t.expand+' '+t.wait:t.only}</span></p>
+    <ol id="primary">${lines}</ol>
+    <p class="note">${icon('cycle')}<span>${t.only}</span></p>
   </section>`
   $('copy').onclick=async e=>{
     const span=e.currentTarget.querySelector('span')
@@ -89,16 +86,15 @@ function render(){
 }
 async function start(){
   try{
-    [data,translations]=await Promise.all(['assignments.json','translations.json?v=3'].map(async file=>{
+    [data,translations]=await Promise.all(['assignments.json?v=4','translations.json?v=4'].map(async file=>{
       const r=await fetch('./'+file,{cache:'no-store'})
       if(!r.ok)throw Error(r.status);return r.json()
     }))
     members=Object.keys(data.players).sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base'}))
     for(const l of ['en','pt'])$(l).onclick=()=>{
-      const query=$('query')?.value,opened=$('backups')?.open
+      const query=$('query')?.value
       lang=l;save('lang',l);render()
       if(query){$('query').value=query;$('query').oninput()}
-      if(opened)$('backups').open=true
     }
     if(!location.hash&&members.includes(read('member'))) history.replaceState(null,'',hash(read('member')))
     render()
