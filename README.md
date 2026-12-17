@@ -9,7 +9,7 @@ The page runs entirely in the browser. The member, language, theme and manual at
 Replace assignments.json with the new public assignments. Keep names exactly as shown in game. Set updated to a fresh YYYY-MM-DD roster date to start a fresh counter. The players object maps each name to two ordered arrays.
 
 - targets lists the main opponents in priority order.
-- fallback lists every opponent from the first to last permitted backup in board order. The star marks overlap with the primary list. An empty array means the player should stick to the primary list.
+- fallback lists additional opponents in board order. Exclude primary names and repeated backups. The site also filters these automatically. An empty array means the player should stick to the primary list.
 
 All published names and assignments are public. Keep raw captures and simulation results outside this repository.
 

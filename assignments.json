@@ -12,12 +12,8 @@
         "NoNameS2"
       ],
       "fallback": [
-        "zjr",
-        "Doey",
-        "nunwie",
         "Brintar",
         "Jersh",
-        "NoNameS2",
         "BigPapiV1",
         "Chubster",
         "Nunergrave",
@@ -57,12 +53,7 @@
       "fallback": [
         "nunwe",
         "CloudFly",
-        "Shameless",
-        "vALBINOvRHINOv",
-        "ThorOfAncients",
         "Hillbillyzombie",
-        "Mcaptain",
-        "zjr",
         "Doey",
         "nunwie",
         "Brintar",
@@ -106,12 +97,7 @@
       ],
       "fallback": [
         "nunwe",
-        "CloudFly",
         "Shameless",
-        "vALBINOvRHINOv",
-        "ThorOfAncients",
-        "Hillbillyzombie",
-        "Mcaptain",
         "zjr",
         "Doey",
         "nunwie",
@@ -155,18 +141,13 @@
         "nunwie"
       ],
       "fallback": [
-        "nunwe",
-        "CloudFly",
-        "Shameless",
         "vALBINOvRHINOv",
         "ThorOfAncients",
         "Hillbillyzombie",
         "Mcaptain",
         "zjr",
         "Doey",
-        "nunwie",
         "Brintar",
-        "Jersh",
         "NoNameS2",
         "BigPapiV1",
         "Chubster",
@@ -205,17 +186,12 @@
         "nunwe"
       ],
       "fallback": [
-        "nunwe",
-        "CloudFly",
         "Shameless",
-        "vALBINOvRHINOv",
         "ThorOfAncients",
         "Hillbillyzombie",
-        "Mcaptain",
         "zjr",
         "Doey",
         "nunwie",
-        "Brintar",
         "Jersh",
         "NoNameS2",
         "BigPapiV1",
@@ -255,15 +231,10 @@
         "Brintar"
       ],
       "fallback": [
-        "Shameless",
-        "vALBINOvRHINOv",
-        "ThorOfAncients",
-        "Hillbillyzombie",
         "Mcaptain",
         "zjr",
         "Doey",
         "nunwie",
-        "Brintar",
         "Jersh",
         "NoNameS2",
         "BigPapiV1",
@@ -303,14 +274,10 @@
         "ThorOfAncients"
       ],
       "fallback": [
-        "Shameless",
         "vALBINOvRHINOv",
-        "ThorOfAncients",
         "Hillbillyzombie",
-        "Mcaptain",
         "zjr",
         "Doey",
-        "nunwie",
         "Brintar",
         "Jersh",
         "NoNameS2",
@@ -351,12 +318,7 @@
         "zjr"
       ],
       "fallback": [
-        "zjr",
-        "Doey",
         "nunwie",
-        "Brintar",
-        "Jersh",
-        "NoNameS2",
         "BigPapiV1",
         "Chubster",
         "Nunergrave",
@@ -396,12 +358,8 @@
       "fallback": [
         "BigPapiV1",
         "Chubster",
-        "Nunergrave",
         "Sintax",
-        "Thundernuggie",
         "revivemeqt",
-        "370H55V",
-        "FishCrazyMike",
         "Guardian2992",
         "Unstabledane",
         "1Natured",
@@ -433,12 +391,7 @@
       "fallback": [
         "Hillbillyzombie",
         "Mcaptain",
-        "zjr",
-        "Doey",
         "nunwie",
-        "Brintar",
-        "Jersh",
-        "NoNameS2",
         "BigPapiV1",
         "Chubster",
         "Nunergrave",
@@ -478,18 +431,14 @@
       "fallback": [
         "BigPapiV1",
         "Chubster",
-        "Nunergrave",
         "Sintax",
         "Thundernuggie",
         "revivemeqt",
-        "370H55V",
         "FishCrazyMike",
-        "Guardian2992",
         "Unstabledane",
         "1Natured",
         "Desound",
         "Aztec",
-        "Gao",
         "lilsquishes",
         "AntiAnti",
         "rilldykulous",
@@ -513,11 +462,7 @@
         "Jersh"
       ],
       "fallback": [
-        "Doey",
-        "nunwie",
         "Brintar",
-        "Jersh",
-        "NoNameS2",
         "BigPapiV1",
         "Chubster",
         "Nunergrave",
@@ -555,7 +500,6 @@
         "lilsquishes"
       ],
       "fallback": [
-        "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
         "Normando204",
@@ -578,20 +522,15 @@
       "fallback": [
         "BigPapiV1",
         "Chubster",
-        "Nunergrave",
         "Sintax",
         "Thundernuggie",
         "revivemeqt",
-        "370H55V",
-        "FishCrazyMike",
         "Guardian2992",
         "Unstabledane",
         "1Natured",
         "Desound",
         "Aztec",
-        "Gao",
         "lilsquishes",
-        "AntiAnti",
         "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
@@ -615,14 +554,9 @@
       "fallback": [
         "BigPapiV1",
         "Chubster",
-        "Nunergrave",
-        "Sintax",
-        "Thundernuggie",
         "revivemeqt",
         "370H55V",
-        "FishCrazyMike",
         "Guardian2992",
-        "Unstabledane",
         "1Natured",
         "Desound",
         "Aztec",
@@ -653,13 +587,8 @@
         "BigPapiV1",
         "Chubster",
         "Nunergrave",
-        "Sintax",
-        "Thundernuggie",
         "revivemeqt",
-        "370H55V",
-        "FishCrazyMike",
         "Guardian2992",
-        "Unstabledane",
         "1Natured",
         "Desound",
         "Aztec",
@@ -688,12 +617,8 @@
       ],
       "fallback": [
         "1Natured",
-        "Desound",
-        "Aztec",
         "Gao",
         "lilsquishes",
-        "AntiAnti",
-        "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
         "Normando204",
@@ -717,13 +642,8 @@
         "BigPapiV1",
         "Chubster",
         "Nunergrave",
-        "Sintax",
-        "Thundernuggie",
         "revivemeqt",
-        "370H55V",
-        "FishCrazyMike",
         "Guardian2992",
-        "Unstabledane",
         "1Natured",
         "Desound",
         "Aztec",
@@ -753,20 +673,15 @@
       "fallback": [
         "BigPapiV1",
         "Chubster",
-        "Nunergrave",
-        "Sintax",
-        "Thundernuggie",
         "revivemeqt",
         "370H55V",
         "FishCrazyMike",
         "Guardian2992",
-        "Unstabledane",
         "1Natured",
         "Desound",
         "Aztec",
         "Gao",
         "lilsquishes",
-        "AntiAnti",
         "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
@@ -788,7 +703,6 @@
         "rilldykulous"
       ],
       "fallback": [
-        "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
         "Normando204",
@@ -810,11 +724,9 @@
       ],
       "fallback": [
         "1Natured",
-        "Desound",
         "Aztec",
         "Gao",
         "lilsquishes",
-        "AntiAnti",
         "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
@@ -839,11 +751,8 @@
         "MysticalParsley",
         "BAGMAN",
         "Normando204",
-        "cheskafran",
         "Rosebudsys",
-        "FBISURVEILLANCE",
         "Sephy",
-        "JacobG",
         "MBagain"
       ]
     },
@@ -856,9 +765,7 @@
         "BigPapiV1"
       ],
       "fallback": [
-        "Sephy",
-        "JacobG",
-        "MBagain"
+        "Sephy"
       ]
     },
     "Silverfoxes": {
@@ -870,7 +777,6 @@
         "Desound"
       ],
       "fallback": [
-        "rilldykulous",
         "MysticalParsley",
         "BAGMAN",
         "Normando204",
@@ -891,12 +797,9 @@
         "FBISURVEILLANCE"
       ],
       "fallback": [
-        "MysticalParsley",
         "BAGMAN",
         "Normando204",
-        "cheskafran",
         "Rosebudsys",
-        "FBISURVEILLANCE",
         "Sephy",
         "JacobG",
         "MBagain"
@@ -932,12 +835,9 @@
         "Chubster"
       ],
       "fallback": [
-        "MysticalParsley",
         "BAGMAN",
         "Normando204",
-        "cheskafran",
         "Rosebudsys",
-        "FBISURVEILLANCE",
         "Sephy",
         "JacobG",
         "MBagain"
@@ -959,9 +859,7 @@
         "BigPapiV1"
       ],
       "fallback": [
-        "Sephy",
-        "JacobG",
-        "MBagain"
+        "JacobG"
       ]
     },
     "pullet": {
@@ -973,12 +871,9 @@
         "MysticalParsley"
       ],
       "fallback": [
-        "MysticalParsley",
         "BAGMAN",
         "Normando204",
-        "cheskafran",
         "Rosebudsys",
-        "FBISURVEILLANCE",
         "Sephy",
         "JacobG",
         "MBagain"
@@ -1014,8 +909,6 @@
         "Rosebudsys"
       ],
       "fallback": [
-        "Sephy",
-        "JacobG",
         "MBagain"
       ]
     },
@@ -1045,8 +938,6 @@
         "Sephy"
       ],
       "fallback": [
-        "Sephy",
-        "JacobG",
         "MBagain"
       ]
     },
@@ -1059,9 +950,7 @@
         "MBagain"
       ],
       "fallback": [
-        "Sephy",
-        "JacobG",
-        "MBagain"
+        "JacobG"
       ]
     },
     "BingBongg": {

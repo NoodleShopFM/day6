@@ -50,9 +50,10 @@ function showDirectory(invalid){
   q.oninput=filter; filter()
 }
 function showMember(name){
-  const {targets,fallback}=data.players[name]
+  const {targets,fallback:backups}=data.players[name]
+  const fallback=[...new Set(backups)].filter(n=>!targets.includes(n))
   const key=JSON.stringify([data.updated,data.clan,data.opponent,name])
-  const lines=(names,backup)=>names.map((n,i)=>`<li class="row"><span class="number">${backup?(targets.includes(n)?'★':'•'):i+1}</span>${esc(n)}</li>`).join('')
+  const lines=(names,backup)=>names.map((n,i)=>`<li class="row"><span class="number">${backup?'•':i+1}</span>${esc(n)}</li>`).join('')
   save('member',name)
   app.className='detail'
   app.innerHTML=`<section class="panel">
