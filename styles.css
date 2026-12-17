@@ -8,8 +8,8 @@ button{background:none;border:0;padding:0}button:disabled{opacity:.4;cursor:defa
 a{text-decoration:none}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 header{background:var(--nav);border-bottom:1px solid var(--line)}
-nav,.mark,.tools,.lang,.line,.row,.counter,.member,.step,.back,.share,summary,.between{display:flex;align-items:center}
-nav,.between,.member,.counter,summary,.line{justify-content:space-between}
+nav,.mark,.tools,.lang,.line,.row,.member,.step,.back,.share,summary,.between{display:flex;align-items:center}
+nav,.between,.member,summary,.line{justify-content:space-between}
 nav{max-width:1024px;margin:auto;height:68px;padding:0 24px}
 .mark{font-weight:800;letter-spacing:-.5px;font-size:19px;gap:10px}
 .mark svg,.number,.vs,.eyebrow{color:var(--gold)}
@@ -37,15 +37,15 @@ label.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px color-mi
 input{background:none;outline:none!important;width:100%;border:0;color:var(--text);height:54px;min-width:0}
 input::placeholder{color:var(--sub)}
 .roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}
-.member,.share,.counter button,.back{border-radius:10px;font-weight:650}
+.member,.share,.back{border-radius:10px;font-weight:650}
 .member{min-height:51px;background:var(--row);padding:10px 14px;gap:4px;border:1px solid transparent;overflow-wrap:anywhere}
 .member .icon,summary .icon{width:16px;color:var(--blue)}
-.member:hover,.share:hover,.counter button:enabled:hover{border-color:var(--blue);color:var(--blue)}
+.member:hover,.share:hover{border-color:var(--blue);color:var(--blue)}
 .line{gap:10px;color:var(--sub);font-size:13px;font-weight:600}
 .roster p{grid-column:1/-1;text-align:center;margin:18px 0}
 .back,.share{font-size:14px;color:var(--blue);gap:6px;min-height:42px}
 .back .icon{transform:rotate(180deg);width:15px}
-.share,.counter button{border:1px solid var(--line);padding:8px 12px}
+.share{border:1px solid var(--line);padding:8px 12px}
 .share .icon{width:17px}
 .detail .panel{padding-top:14px}
 .detail h2{margin:8px 0 12px;font-size:29px}
@@ -61,12 +61,12 @@ details{border:1px solid var(--line);border-radius:12px;background:var(--row);pa
 summary{min-height:56px;list-style:none;font-weight:700;gap:12px;color:var(--blue)}
 summary::-webkit-details-marker{display:none}summary .icon{transform:rotate(90deg)}details[open] summary .icon{transform:rotate(-90deg)}
 details ol{padding:0 10px;background:var(--card);border-radius:10px}
-.note{display:flex;align-items:flex-start;gap:10px;margin:15px 0;font-size:14px}
+.note{display:flex;align-items:flex-start;gap:10px;margin:15px 0 0;font-size:14px}
 .note svg{color:var(--blue)}
-.counter{border-top:1px solid var(--line);padding-top:16px;gap:10px}
-.counter small{display:block;font-size:12px}
-.counter .tools{gap:9px;white-space:nowrap}
-.counter button{font-size:21px;line-height:1;min-width:40px;height:40px}
+
+
+
+
 #saved{margin-top:8px;font-size:13px;overflow-wrap:anywhere}
 footer{text-align:center;padding:20px;font-size:13px}
 @media(max-width:750px){.roster{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{height:215px}.match{padding-top:30px}#land{width:116%;left:-8%}}
@@ -76,7 +76,7 @@ h1{font-size:clamp(29px,9vw,48px);gap:12px}.eyebrow{font-size:10px}#date{font-si
 .hero{height:182px}.match{padding-top:24px}.detail h2{margin:4px 0 10px;font-size:24px}
 main{padding:0 10px;margin-top:-43px}.panel{padding:16px 13px;border-radius:16px}h2{font-size:22px}
 .roster{gap:6px}.member{padding:9px;font-size:14px;min-height:48px}.member .icon{width:12px}
-label.search{margin:12px 0}input{height:48px}p{font-size:14px}.steps{padding:10px;gap:7px;margin-bottom:14px}.step{gap:5px;font-size:13px}.step+.step{padding-left:8px}.step .icon{width:16px;height:16px}.detail .panel{padding-top:6px}.row{min-height:42px}.counter .tools{gap:6px}.counter{font-size:14px}
+label.search{margin:12px 0}input{height:48px}p{font-size:14px}.steps{padding:10px;gap:7px;margin-bottom:14px}.step{gap:5px;font-size:13px}.step+.step{padding-left:8px}.step .icon{width:16px;height:16px}.detail .panel{padding-top:6px}.row{min-height:42px}
 }
 @media(max-width:365px){.member .icon,.step svg{display:none}.lang button{padding:6px 8px}.share{padding:6px}.mark{letter-spacing:-.7px}}
 @media print{.tools,.share,.back,.hero,#land,footer{display:none}main{margin:0}.panel{box-shadow:none}}

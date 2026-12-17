@@ -3,14 +3,13 @@ const $ = id => document.getElementById(id)
 const icon = name => '<svg class="icon" aria-hidden="true"><use href="#'+name+'"/></svg>'
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const memory = new Map()
-let persistent = true
 function save(k,v) {
   memory.set(k,v)
-  try { localStorage.setItem('duel:'+k,v) } catch { persistent=false }
+  try { localStorage.setItem('duel:'+k,v) } catch {  }
 }
 function read(k) {
   if(memory.has(k)) return memory.get(k)
-  try { return localStorage.getItem('duel:'+k) } catch { persistent=false;return null }
+  try { return localStorage.getItem('duel:'+k) } catch { return null }
 }
 let lang=read('lang') || (navigator.language.startsWith('pt')?'pt':'en')
 let theme=read('theme') || (matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')
@@ -52,7 +51,6 @@ function showDirectory(invalid){
 function showMember(name){
   const {targets,fallback:backups}=data.players[name]
   const fallback=[...new Set(backups)].filter(n=>!targets.includes(n))
-  const key=JSON.stringify([data.updated,data.clan,data.opponent,name])
   const lines=(names,backup)=>names.map((n,i)=>`<li class="row"><span class="number">${backup?'•':i+1}</span>${esc(n)}</li>`).join('')
   save('member',name)
   app.className='detail'
@@ -68,18 +66,7 @@ function showMember(name){
     ${fallback.length?`<details id="backups"><summary>${t.backup} (${fallback.length}) ${icon('arrow')}</summary>
       <p>${t.backupIntro}</p><ol>${lines(fallback,true)}</ol></details>`:''}
     <p class="note">${icon('cycle')}<span>${fallback.length?t.expand+' '+t.wait:t.only}</span></p>
-    <div class="counter"><div><b id="label"></b><small>${persistent?t.local:t.private}</small></div>
-    <div class="tools"><button id="less" aria-label="${t.less}">−</button><b id="used" aria-live="polite"></b><button id="more" aria-label="${t.more}">+</button></div></div>
   </section>`
-  let count=Number(read(key))||0
-  function set(delta){
-    count=Math.max(0,Math.min(5,count+delta))
-    if(delta)save(key,String(count))
-    $('used').textContent=count+' / 5';$('less').disabled=count===0;$('more').disabled=count===5
-    $('label').textContent=count===5?t.complete:t.count
-  }
-  set(0)
-  $('less').onclick=()=>set(-1);$('more').onclick=()=>set(1)
   $('copy').onclick=async e=>{
     const span=e.currentTarget.querySelector('span')
     const url=new URL(location.href);url.search='';url.hash=hash(name)

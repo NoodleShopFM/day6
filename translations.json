@@ -24,12 +24,6 @@
     "backupIntro": "Start at the top. Only attack names on this list.",
     "wait": "If no listed target is available, save your attacks. After a reset, start again at your first target.",
     "only": "Stick to these names. If all are grey, wait for a reset and start at the top again.",
-    "count": "Attacks used",
-    "local": "Manual · saved on this device",
-    "private": "Manual · this tab only",
-    "more": "Add one attack",
-    "less": "Undo one attack",
-    "complete": "All five attacks used",
     "switch": "Change theme",
     "footer": "Check the game for live target availability."
   },
@@ -58,12 +52,6 @@
     "backupIntro": "Comece pelo topo. Ataque só os nomes desta lista.",
     "wait": "Se não houver alvos disponíveis, guarde seus ataques. Quando a lista reiniciar, volte ao primeiro alvo principal.",
     "only": "Ataque apenas esses jogadores. Se todos estiverem em cinza, aguarde a lista reiniciar e volte ao primeiro nome.",
-    "count": "Ataques usados",
-    "local": "Manual · salvo neste aparelho",
-    "private": "Manual · só nesta aba",
-    "more": "Somar um ataque",
-    "less": "Desfazer um ataque",
-    "complete": "Você usou os cinco ataques",
     "switch": "Mudar tema",
     "footer": "Confira no jogo quais alvos estão disponíveis."
   }
