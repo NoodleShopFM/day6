@@ -1,0 +1,1154 @@
+{
+  "clan": "P3AK",
+  "opponent": "M3RCY",
+  "updated": "2026-12-16",
+  "players": {
+    "xJneB": {
+      "targets": [
+        "zjr",
+        "Doey",
+        "Hillbillyzombie",
+        "nunwie",
+        "NoNameS2"
+      ],
+      "fallback": [
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "NavyGrapeCoat": {
+      "targets": [
+        "vALBINOvRHINOv",
+        "Shameless",
+        "ThorOfAncients",
+        "zjr",
+        "Mcaptain"
+      ],
+      "fallback": [
+        "nunwe",
+        "CloudFly",
+        "Shameless",
+        "vALBINOvRHINOv",
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "ninjafish": {
+      "targets": [
+        "Mcaptain",
+        "ThorOfAncients",
+        "CloudFly",
+        "vALBINOvRHINOv",
+        "Hillbillyzombie"
+      ],
+      "fallback": [
+        "nunwe",
+        "CloudFly",
+        "Shameless",
+        "vALBINOvRHINOv",
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Trav808": {
+      "targets": [
+        "Shameless",
+        "CloudFly",
+        "nunwe",
+        "Jersh",
+        "nunwie"
+      ],
+      "fallback": [
+        "nunwe",
+        "CloudFly",
+        "Shameless",
+        "vALBINOvRHINOv",
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "SithLordCrispy": {
+      "targets": [
+        "CloudFly",
+        "vALBINOvRHINOv",
+        "Brintar",
+        "Mcaptain",
+        "nunwe"
+      ],
+      "fallback": [
+        "nunwe",
+        "CloudFly",
+        "Shameless",
+        "vALBINOvRHINOv",
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "LSV": {
+      "targets": [
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "vALBINOvRHINOv",
+        "Shameless",
+        "Brintar"
+      ],
+      "fallback": [
+        "Shameless",
+        "vALBINOvRHINOv",
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Reallazerr": {
+      "targets": [
+        "nunwie",
+        "Mcaptain",
+        "Shameless",
+        "nunwe",
+        "ThorOfAncients"
+      ],
+      "fallback": [
+        "Shameless",
+        "vALBINOvRHINOv",
+        "ThorOfAncients",
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Sqwitters": {
+      "targets": [
+        "Doey",
+        "Jersh",
+        "NoNameS2",
+        "Brintar",
+        "zjr"
+      ],
+      "fallback": [
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Kross": {
+      "targets": [
+        "Nunergrave",
+        "nunwe",
+        "FishCrazyMike",
+        "370H55V",
+        "Thundernuggie"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Bangout": {
+      "targets": [
+        "Brintar",
+        "zjr",
+        "Jersh",
+        "NoNameS2",
+        "Doey"
+      ],
+      "fallback": [
+        "Hillbillyzombie",
+        "Mcaptain",
+        "zjr",
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "ButteredToast": {
+      "targets": [
+        "nunwe",
+        "Nunergrave",
+        "Guardian2992",
+        "Gao",
+        "370H55V"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Kravats": {
+      "targets": [
+        "Hillbillyzombie",
+        "NoNameS2",
+        "nunwie",
+        "Doey",
+        "Jersh"
+      ],
+      "fallback": [
+        "Doey",
+        "nunwie",
+        "Brintar",
+        "Jersh",
+        "NoNameS2",
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "PirateKingLuffy": {
+      "targets": [
+        "1Natured",
+        "rilldykulous",
+        "revivemeqt",
+        "Aztec",
+        "lilsquishes"
+      ],
+      "fallback": [
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "shortendofstick": {
+      "targets": [
+        "FishCrazyMike",
+        "370H55V",
+        "Nunergrave",
+        "AntiAnti",
+        "Gao"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "H20Alien": {
+      "targets": [
+        "Thundernuggie",
+        "Sintax",
+        "Unstabledane",
+        "FishCrazyMike",
+        "Nunergrave"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "BigMidget": {
+      "targets": [
+        "Unstabledane",
+        "FishCrazyMike",
+        "370H55V",
+        "Thundernuggie",
+        "Sintax"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Futchy": {
+      "targets": [
+        "AntiAnti",
+        "Desound",
+        "rilldykulous",
+        "Guardian2992",
+        "Aztec"
+      ],
+      "fallback": [
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Bigboyy": {
+      "targets": [
+        "370H55V",
+        "Thundernuggie",
+        "Sintax",
+        "Unstabledane",
+        "FishCrazyMike"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Psychic": {
+      "targets": [
+        "Sintax",
+        "Unstabledane",
+        "Thundernuggie",
+        "Nunergrave",
+        "AntiAnti"
+      ],
+      "fallback": [
+        "BigPapiV1",
+        "Chubster",
+        "Nunergrave",
+        "Sintax",
+        "Thundernuggie",
+        "revivemeqt",
+        "370H55V",
+        "FishCrazyMike",
+        "Guardian2992",
+        "Unstabledane",
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Krzy": {
+      "targets": [
+        "Guardian2992",
+        "revivemeqt",
+        "Desound",
+        "1Natured",
+        "rilldykulous"
+      ],
+      "fallback": [
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "KoreanJesus": {
+      "targets": [
+        "Desound",
+        "Guardian2992",
+        "AntiAnti",
+        "Sintax",
+        "revivemeqt"
+      ],
+      "fallback": [
+        "1Natured",
+        "Desound",
+        "Aztec",
+        "Gao",
+        "lilsquishes",
+        "AntiAnti",
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Nachodaddy": {
+      "targets": [
+        "FBISURVEILLANCE",
+        "Chubster",
+        "lilsquishes",
+        "cheskafran",
+        "JacobG"
+      ],
+      "fallback": [
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "mocol": {
+      "targets": [
+        "Rosebudsys",
+        "MysticalParsley",
+        "JacobG",
+        "MBagain",
+        "BigPapiV1"
+      ],
+      "fallback": [
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Silverfoxes": {
+      "targets": [
+        "revivemeqt",
+        "Aztec",
+        "1Natured",
+        "rilldykulous",
+        "Desound"
+      ],
+      "fallback": [
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "DankAnvil": {
+      "targets": [
+        "Gao",
+        "cheskafran",
+        "MysticalParsley",
+        "Chubster",
+        "FBISURVEILLANCE"
+      ],
+      "fallback": [
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "cupidshuffle": {
+      "targets": [
+        "Aztec",
+        "1Natured",
+        "Gao",
+        "revivemeqt",
+        "Guardian2992"
+      ],
+      "fallback": [
+        "rilldykulous",
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "NoodleDoodle": {
+      "targets": [
+        "lilsquishes",
+        "FBISURVEILLANCE",
+        "cheskafran",
+        "MysticalParsley",
+        "Chubster"
+      ],
+      "fallback": [
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "XxCuttyKevxX": {
+      "targets": [
+        "Nanaya9031",
+        "Maverick204"
+      ],
+      "fallback": []
+    },
+    "Craythor": {
+      "targets": [
+        "MysticalParsley",
+        "MBagain",
+        "Sephy",
+        "Rosebudsys",
+        "BigPapiV1"
+      ],
+      "fallback": [
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "pullet": {
+      "targets": [
+        "cheskafran",
+        "lilsquishes",
+        "Chubster",
+        "FBISURVEILLANCE",
+        "MysticalParsley"
+      ],
+      "fallback": [
+        "MysticalParsley",
+        "BAGMAN",
+        "Normando204",
+        "cheskafran",
+        "Rosebudsys",
+        "FBISURVEILLANCE",
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Thanoss": {
+      "targets": [
+        "BAGMAN",
+        "DegenPopPop"
+      ],
+      "fallback": []
+    },
+    "TickledPickle": {
+      "targets": [
+        "AshenOne",
+        "Ghast"
+      ],
+      "fallback": []
+    },
+    "Popap": {
+      "targets": [
+        "Fayuim",
+        "NateBreaksClays"
+      ],
+      "fallback": []
+    },
+    "Kaleo121": {
+      "targets": [
+        "JacobG",
+        "Sephy",
+        "BigPapiV1",
+        "Normando204",
+        "Rosebudsys"
+      ],
+      "fallback": [
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "Boodude": {
+      "targets": [
+        "BAGMAN",
+        "Ghast"
+      ],
+      "fallback": []
+    },
+    "Jessemb": {
+      "targets": [
+        "Sephy",
+        "JacobG",
+        "MBagain",
+        "BigPapiV1",
+        "Normando204"
+      ],
+      "fallback": []
+    },
+    "RealMango": {
+      "targets": [
+        "BigPapiV1",
+        "Normando204",
+        "Rosebudsys",
+        "JacobG",
+        "Sephy"
+      ],
+      "fallback": [
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "fritossssss": {
+      "targets": [
+        "Chubster",
+        "BigPapiV1",
+        "Normando204",
+        "Sephy",
+        "MBagain"
+      ],
+      "fallback": [
+        "Sephy",
+        "JacobG",
+        "MBagain"
+      ]
+    },
+    "BingBongg": {
+      "targets": [
+        "IronGnomey",
+        "DegenPopPop"
+      ],
+      "fallback": []
+    },
+    "Shmozerrr": {
+      "targets": [
+        "Maverick204",
+        "IronGnomey"
+      ],
+      "fallback": []
+    },
+    "Pnomoney": {
+      "targets": [
+        "Fayuim",
+        "BAGMAN"
+      ],
+      "fallback": []
+    },
+    "Turivin": {
+      "targets": [
+        "Normando204",
+        "Rosebudsys",
+        "MBagain",
+        "BAGMAN"
+      ],
+      "fallback": []
+    },
+    "UhhAndrew": {
+      "targets": [
+        "NateBreaksClays",
+        "Fayuim"
+      ],
+      "fallback": []
+    },
+    "TheReapout": {
+      "targets": [
+        "NateBreaksClays",
+        "MACHlNE"
+      ],
+      "fallback": []
+    },
+    "TraviiC": {
+      "targets": [
+        "TobyJackson",
+        "Nanaya9031"
+      ],
+      "fallback": []
+    },
+    "Billbush": {
+      "targets": [
+        "DegenPopPop",
+        "Maverick204"
+      ],
+      "fallback": []
+    },
+    "HughJanis": {
+      "targets": [
+        "IronGnomey",
+        "AcidRayne"
+      ],
+      "fallback": []
+    },
+    "Napz": {
+      "targets": [
+        "MACHlNE",
+        "AshenOne"
+      ],
+      "fallback": []
+    },
+    "MyFrostBites": {
+      "targets": [
+        "Ghast",
+        "AcidRayne"
+      ],
+      "fallback": []
+    },
+    "PuzzledDictator": {
+      "targets": [
+        "AcidRayne",
+        "TobyJackson"
+      ],
+      "fallback": []
+    }
+  }
+}

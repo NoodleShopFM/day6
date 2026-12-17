@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1423">
+<meta name="robots" content="noindex">
+<title>Day 6 Duels</title>
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></symbol>
+<symbol id="cycle" viewBox="0 0 24 24"><path d="M3 11a9 9 0 0 1 16-5l2 3m0-6v6h-6M21 13a9 9 0 0 1-16 5l-2-3m0 6v-6h6"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/></symbol>
+</defs></svg>
+<header><nav>
+<div class="mark"><svg viewBox="0 0 48 36" width="38" fill="currentColor" aria-hidden="true"><path d="M1 32 19 4l5 8-4 6-1-3L8 32zM12 32 32 1l16 31h-7l-9-19-5 9 5-3 6 13H26l-3-5-3 5z"/></svg><span id="brand">Day 6 Duels</span></div>
+<div class="tools"><div class="lang"><button id="en" lang="en">EN</button><button id="pt" lang="pt-BR">PT</button></div><button id="theme" aria-label="Theme"></button></div>
+</nav></header>
+<div class="hero">
+<svg id="land" viewBox="0 0 1440 270" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="var(--bg)" stop-opacity="0"/><stop offset="1" stop-color="var(--bg)"/></linearGradient>
+<g id="fir"><path d="M0 0l-6 18 3-1-7 15 5-2-8 16 11-3v9h4v-9l11 3-8-16 5 2-7-15 3 1z"/></g>
+<g id="peak">
+<path fill="var(--rock)" d="M-25 151 58 98 87 103 167 33 183 47 202 38 285 106 329 96 414 159 464 154 630 235H0Z"/>
+<path fill="var(--shadow)" d="M167 33 144 100 212 178 178 113 208 129 182 78 257 151 207 84 285 106 202 38 183 47Z"/>
+<path fill="var(--ice)" d="M77 112 167 33 183 47 202 38 254 81 213 59 221 72 198 57 193 77 173 55 174 70 164 61 142 92 149 66 118 100 127 81Z"/>
+<path fill="var(--ice)" opacity=".65" d="M278 126 329 96 379 133 332 113 345 131 315 110Z"/>
+<path fill="var(--shadow)" d="M0 114 75 146 119 139 187 177 276 155 385 193 443 181 620 238H0Z"/>
+</g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v270H0z"/>
+<g id="stars" fill="var(--ice)"></g>
+<path fill="var(--rock)" opacity=".55" d="M0 100 165 127 301 66 380 133 420 121 610 201 740 176 818 189 980 111 1010 127 1142 55 1222 103 1440 76V270H0Z"/>
+<use href="#peak"/><use href="#peak" transform="translate(1440 10) scale(-1 1)"/>
+<g id="trees" fill="var(--bg)"></g>
+<path fill="url(#fade)" d="M0 110h1440v160H0z"/>
+</svg>
+<div class="match"><div class="eyebrow" id="kicker">Forge Master</div>
+<h1><span id="ours"></span><span class="vs">VS</span><span id="theirs"></span></h1>
+<div id="date"></div></div></div>
+<main id="app"><p role="status">Loading…</p></main>
+<footer id="footer"></footer>
+</body></html>
