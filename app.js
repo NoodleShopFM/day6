@@ -75,6 +75,15 @@ function render(){
   $('theme').setAttribute('aria-label',t.switch)
   $('brand').textContent=t.brand;$('kicker').textContent=t.kicker
   $('ours').textContent=data.clan;$('theirs').textContent=data.opponent
+  if(!members.length){
+    $('date').textContent=''
+    $('footer').textContent=''
+    document.title=t.brand+' · '+data.clan
+    const title=lang==='pt'?'Novos alvos em breve':'Updated targets coming soon'
+    const note=lang==='pt'?'A lista anterior foi removida. Aguarde os novos alvos antes de atacar.':'The previous lists have been cleared. Please wait for the new targets before attacking.'
+    app.innerHTML='<section class="panel" role="status"><h2>'+title+'</h2><p>'+note+'</p></section>'
+    return
+  }
   $('date').textContent=t.date+' · '+new Date(data.updated+'T12:00:00').toLocaleDateString(document.documentElement.lang,{month:'short',year:'numeric',day:'numeric'})
   $('footer').textContent=t.footer
   let selected=''
@@ -86,7 +95,7 @@ function render(){
 }
 async function start(){
   try{
-    [data,translations]=await Promise.all(['assignments.json?v=4','translations.json?v=4'].map(async file=>{
+    [data,translations]=await Promise.all(['assignments.json?v=5','translations.json?v=4'].map(async file=>{
       const r=await fetch('./'+file,{cache:'no-store'})
       if(!r.ok)throw Error(r.status);return r.json()
     }))
