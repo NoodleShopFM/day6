@@ -95,7 +95,7 @@ function render(){
 }
 async function start(){
   try{
-    [data,translations]=await Promise.all(['assignments.json?v=5','translations.json?v=4'].map(async file=>{
+    [data,translations]=await Promise.all(['assignments.json?v=6','translations.json?v=4'].map(async file=>{
       const r=await fetch('./'+file,{cache:'no-store'})
       if(!r.ok)throw Error(r.status);return r.json()
     }))
